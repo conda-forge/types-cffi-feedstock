@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.1.0.20261217"
+  version: "2.1.0.20261220"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-cffi/types_cffi-${{ version }}.tar.gz
-  sha256: 957b045e5f8241878c9f309b14893256ef463f08e6ec42ef985e6a71bc21e10d
+  sha256: 1eeb1daa8e28be3887eaba06da6bd36999929fd021a32cf9889d48375022f8ef
 
 build:
   number: 0
